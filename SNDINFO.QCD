@@ -215,8 +215,8 @@ button2				"Sounds/HalfLifeAmbience/buttons/button1.ogg"
 button3				"Sounds/HalfLifeAmbience/buttons/button7.ogg"
 button4				"Sounds/HalfLifeAmbience/buttons/button4.ogg"
 
-Warbler		"Sounds/hlSFX/Leiothlypis _celata_song01-converted.ogg"
-Cardinal	"Sounds/hlSFX/Pyrrhuloxia _Cardinalis -inuatus_Song_02-converted.ogg"
+Warbler		"Sounds/hlSFX/warbler.ogg"
+Cardinal	"Sounds/hlSFX/cardinal.ogg"
 
 
 $random rocketgroan { rocketgroan1 rocketgroan2 rocketgroan3 rocketgroan4 }
