@@ -961,6 +961,7 @@ map QCTF06 "CTF-Face"
 	Category2 // CTF
 	PreviewPic = "PVQCTF06"
 	UsePlayerStartZ
+	sky1 = "MRPSKY"
 	Next = "QCTF01"
 }
 
